@@ -1,0 +1,6 @@
+{
+  "name": "DaurSisa AI",
+  "description": "Foto sampah atau barang bekas di rumahmu, ubah jadi pupuk organik dan kerajinan tangan bernilai guna.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
